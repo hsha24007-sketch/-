@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>とにかく明るい！毎日おみくじ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- トップ画面（引く前の静かな状態） -->
+        <div id="start-screen" class="screen">
+            <h1 class="main-title">今日の運勢は？</h1>
+            <p class="subtitle">1日1回限定。今日のお守りとなる言葉を引きましょう。</p>
+            <div class="omikuji-box-container">
+                <div id="omikuji-box" class="omikuji-box">🥠</div>
+            </div>
+            <button id="draw-btn" class="action-btn">おみくじを引く</button>
+        </div>
+
+        <!-- 結果画面（引いた後の状態） -->
+        <div id="result-screen" class="screen hidden">
+            <!-- 演出用のエフェクトコンテナ -->
+            <div id="effect-overlay" class="effect-overlay"></div>
+            
+            <div class="result-card">
+                <div class="result-header">本日の運勢</div>
+                <div id="fortune-text" class="fortune-display">大吉</div>
+                
+                <div class="quote-container">
+                    <p id="quote-text" class="quote-display">ここに名言が表示されます</p>
+                </div>
+                
+                <div id="item-container" class="item-display">
+                    <span>💡 ラッキーアイテム: </span><span id="item-text">ラッキーアイテム</span>
+                </div>
+                
+                <p class="footer-note">今日の結果は固定されました。明日0:00にまた引けます！</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
